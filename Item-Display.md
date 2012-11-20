@@ -108,9 +108,9 @@ Several conditions let you match items of certain quality:
 - NMAG: matches nonmagical items
 - ETH: matches ethereal items
 
-For example, to write all superior ethereal item names in purple, do this:
+For example, to write all unique ethereal item names in purple, do this:
 
-    ItemDisplay[ETH SUP]: %PURPLE%%NAME%
+    ItemDisplay[ETH UNI]: %PURPLE%%NAME%
 
 ## Sockets
 
