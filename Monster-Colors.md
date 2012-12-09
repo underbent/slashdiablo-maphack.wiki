@@ -5,15 +5,15 @@ The "Monster Color" parameters in BH.cfg let you control the colors of monster s
     Monster Color[Champion]: 0x91
     Monster Color[Boss]:     0x84
 
-This makes normal monsters appear red on the map, boss monsters appear green, minions of bosses appear orange, and champions appear blue.
+This makes normal monsters appear red on the map, boss monsters appear green, minions of bosses appear orange, and champions appear blue. (See the link at the bottom of this page to determine the available colors, and the codes corresponding to them.)
 
 You can also control the colors of individual monster types. Suppose you want to make the basic Act 1 zombie appear purple on the map. First find the monster in this [monster list](Monsters). Zombies show up in that list with monster number 5. So add this line to BH.cfg:
 
     Monster Color[5]: 0x9B
 
-Now all zombies on the map will be purple.
+Now all zombies on the map will be purple. This purple color will override the Minion/Champion colors, but not the Boss color -- a zombie boss will still appear green (though its minions will be purple).
 
-Note that monsters will often show up in the list multiple times (this can happen for example when an Act 2 monster is also a "guest" monster in Act 5, so it gets multiple entries in the list). In this case, find all occurrences of the monster in the list and put an entry in BH.cfg for each monster number.
+Monsters will often show up in the monster list multiple times (this can happen for example when a monster is also a "guest" monster with different stats in a different act, so it gets multiple entries in the list). When this happens, find all occurrences of the monster in the list and put an entry in BH.cfg for each monster number.
 
 Here is a basic example that makes gloams and those little exploding undead doll guys appear purple on the map:
 
