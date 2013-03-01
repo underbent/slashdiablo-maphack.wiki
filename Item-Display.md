@@ -174,6 +174,8 @@ To display ethereal elite polearms capable of 4+ sockets in purple, use these tw
     ItemDisplay[WP8 ETH ELT NMAG SOCK=0 !7o7]: %PURPLE%%NAME%
     ItemDisplay[WP8 ETH ELT NMAG SOCK>3]: %PURPLE%%NAME%
 
+The exclamation point represents logical negation, which in this case means not matching item code 7o7 (ogre axe).
+
 ## Runes and Gems
 
 The "RUNE" condition can be used to match different types of runes based on the rune number. To display runes Lem and higher in purple "20 - Lem" format:
@@ -186,10 +188,14 @@ To display all flawless and perfect gems in purple:
 
 ## Class Skills
 
-Matching class skills is a bit more complicated. First, look up the number of the skill on this page: [skills list](Skills). For example, Battle Orders is skill number 149. So to display barbarian helms capable of 3os with +3 to BO in purple:
+Matching individual skills is a bit more complicated. First, look up the number of the skill on this page: [skills list](Skills). For example, Battle Orders is skill number 149. So to display barbarian helms capable of 3os with +3 to BO in purple:
 
     ItemDisplay[CL2 ILVL>25 SOCK=0 NMAG SK149>2]: %PURPLE%%NAME%
     ItemDisplay[CL2 SOCK=3 NMAG SK149>2]: %PURPLE%%NAME%
+
+Use "CLSK" instead of "SK" to match bonuses to class skills (0=amazon, 1=sorceress, 2=necromancer, 3=paladin, 4=barbarian, 5=druid, 6=assassin) rather than individual skills. This will match grand matron bows with +2/+3 to amazon skills:
+
+    ItemDisplay[amc CLSK0>2]: %PURPLE%%NAME%
 
 ## Other Conditions
 
@@ -203,9 +209,13 @@ Other miscellaneous conditions:
 
 ## Marking Items on the Map
 
-You can mark any matching item on the map with an orange square by putting %MAP% anywhere in the action for the rule. This will put all mage plates on the map without changing the name:
+You can mark any matching item on the map with a square by putting %MAP% anywhere in the action for the rule. This will put all mage plates on the map as a white square without changing the name:
 
     ItemDisplay[xtp]: %NAME%%MAP%
+
+This square will be white because a color was not specified; if a color is used before the %MAP% action, then that will be used as the square color. For example, this marks mage plates with blue squares:
+
+    ItemDisplay[xtp]: %NAME%%BLUE%%MAP%
 
 ## Example Configuration
 
