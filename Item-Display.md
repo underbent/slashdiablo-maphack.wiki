@@ -195,7 +195,7 @@ Matching individual skills is a bit more complicated. First, look up the number 
 
 Use "CLSK" instead of "SK" to match bonuses to class skills (0=amazon, 1=sorceress, 2=necromancer, 3=paladin, 4=barbarian, 5=druid, 6=assassin) rather than individual skills. This will match grand matron bows with +2/+3 to amazon skills:
 
-    ItemDisplay[amc CLSK0>2]: %PURPLE%%NAME%
+    ItemDisplay[amc CLSK0>1]: %PURPLE%%NAME%
 
 ## Other Conditions
 
