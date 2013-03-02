@@ -14,13 +14,15 @@ To use Advanced Item Display, you will configure rules in BH.cfg to control how 
 
     ItemDisplay[ ...CONDITIONS... ]: ACTIONS
 
-The CONDITIONS specify a set of conditions an item must satisfy, and ACTIONS specify the actions taken when a matching item is found. The most basic type of action is to simply enter the name you want to see when viewing that item.
-
-If you leave the CONDITIONS empty, the rule will match all items. If you leave the ACTIONS empty, the rule will blank out the names of any matching items.
+The CONDITIONS specify a set of conditions an item must satisfy, and ACTIONS specify the actions taken when a matching item is found. The most basic type of action is to simply enter the name you want to see when viewing that item. If you leave the CONDITIONS empty, the rule will match all items. If you leave the ACTIONS empty, the rule will blank out the names of any matching items.
 
 You will normally have multiple rules in your configuration file. The first rule that matches a given item is the one that will be used to display that item.
 
-Here is a simple rule that matches every item in the game, and gives them all the same name:
+The simplest rule has no conditions and no actions:
+
+    ItemDisplay[]:
+
+This rule will match every item in the game, and will blank out each item's name. (So when you hit the alt key, you will see nothing other than gold stacks.) Next is another simple rule that matches every item in the game, and gives them all the same name:
 
     ItemDisplay[]: Wirt's Other Leg
 
