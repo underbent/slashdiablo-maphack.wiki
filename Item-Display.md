@@ -10,7 +10,7 @@ By enabling the "Advanced Item Display" configuration parameter, you can customi
 - Color Mod
 - Shorten Item Names
 
-When Advanced Item Display is enabled, you can configure rules in BH.cfg to control how items are displayed. These rules look like this:
+To use Advanced Item Display, you will configure rules in BH.cfg to control how items are displayed. These rules look like this:
 
     ItemDisplay[ ...CONDITIONS... ]: ACTIONS
 
@@ -19,6 +19,12 @@ The CONDITIONS specify a set of conditions an item must satisfy, and ACTIONS spe
 If you leave the CONDITIONS empty, the rule will match all items. If you leave the ACTIONS empty, the rule will blank out the names of any matching items.
 
 You will normally have multiple rules in your configuration file. The first rule that matches a given item is the one that will be used to display that item.
+
+Here is a simple rule that matches every item in the game, and gives them all the same name:
+
+    ItemDisplay[]: Wirt's Other Leg
+
+Note that gold stacks are not considered items by the game client, so they are unaffected by anything described here.
 
 ## Item Codes
 
@@ -105,7 +111,7 @@ Several conditions let you match items of certain quality:
 - RARE: matches rare items
 - SET: matches rare items
 - UNI: matches unique items
-- NMAG: matches nonmagical items
+- NMAG: matches nonmagical (white/gray) items
 - ETH: matches ethereal items
 
 For example, to write all unique ethereal item names in purple, do this:
@@ -202,7 +208,7 @@ Use "CLSK" instead of "SK" to match bonuses to class skills (0=amazon, 1=sorcere
 Other miscellaneous conditions:
 
 - ILVL: matches against the item level
-- ED: matches % effective defense/damage (depends on item type)
+- ED: matches % effective defense/damage (depending on item type)
 - RES: matches resist all
 - ID: matches items that have been identified
 - DEF: matches total defense
@@ -222,7 +228,7 @@ This square will be white because a color was not specified; if a color is used 
 Here is a sample configuration file containing some basic rules that display certain items in purple. Ethereality, sockets, and item level are added to the item name. Inferior items are filtered out. Runes over lem are shown on the map.
 
     //Item Display Configuration
-    Advanced Item Display:	True, None
+    Advanced Item Display: True, None
     ItemDisplay[tsc]: %GREEN%**%WHITE%TP
     ItemDisplay[isc]: %GREEN%**%WHITE%ID
     ItemDisplay[vps]: Stam
@@ -249,10 +255,10 @@ Here is a sample configuration file containing some basic rules that display cer
     ItemDisplay[aqv]: Arrows
     ItemDisplay[cqv]: Bolts
     ItemDisplay[key]: Key
-    ItemDisplay[tes]: %NAME% (Andariel/Duriel)
-    ItemDisplay[ceh]: %NAME% (Mephisto)
-    ItemDisplay[bet]: %NAME% (Diablo)
-    ItemDisplay[fed]: %NAME% (Baal)
+    ItemDisplay[tes]: Andy*Duriel Essence
+    ItemDisplay[ceh]: Mephisto Essence
+    ItemDisplay[bet]: Diablo Essence
+    ItemDisplay[fed]: Baal Essence
 
     // Ignore all inferior items
     ItemDisplay[INF]:
