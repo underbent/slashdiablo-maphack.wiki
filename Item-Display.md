@@ -1,6 +1,6 @@
 # Advanced Item Display
 
-By enabling the "Advanced Item Display" configuration parameter, you can customize exactly how items are displayed. It this parameter is enabled, it will supersede these other parameters:
+By enabling the "Advanced Item Display" configuration parameter, you can customize exactly how items are displayed. When this parameter is enabled, it will supersede these other parameters:
 
 - Show Ethereal
 - Show Sockets
@@ -10,7 +10,7 @@ By enabling the "Advanced Item Display" configuration parameter, you can customi
 - Color Mod
 - Shorten Item Names
 
-To use Advanced Item Display, you will configure rules in BH.cfg to control how items are displayed. These rules look like this:
+To use Advanced Item Display, you will configure one or more rules in BH.cfg. Each rule looks like this:
 
     ItemDisplay[ ...CONDITIONS... ]: ACTIONS
 
