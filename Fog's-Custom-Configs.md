@@ -33,7 +33,7 @@ To use this config, simply copy and paste the big code block at the bottom of th
 
     Token DB:		tokens.db
 
-Alternatively, I've also put up a pastebin of my entire BH.cfg so you can just overwrite your current file. (Here: http://pastebin.com/1fBee970 ) 
+Alternatively, I've also put up a pastebin of my entire BH.cfg so you can just overwrite your current file. (Here: http://pastebin.com/fitMX8Nx ) 
 
     // Fog's Custom Config (Revision 2) for BH v0.1.4
     // Shoutout to underbent for updates of BH and a great wiki
