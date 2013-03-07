@@ -5,3 +5,7 @@ Welcome to the slashdiablo-maphack wiki!
 [[How to customize monster colors on the map|Monster-Colors]]
 
 [[Diablo 2 color palette used for color configuration|http://www.bikejr.com/diablo/mh/colorpalette.bmp]]
+
+User configurations:
+
+[[Fog's Custom Configs|Fog's-Custom-Configs]]
