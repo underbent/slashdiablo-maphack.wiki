@@ -29,6 +29,8 @@ Please let me know if I've missed any items that shouldn't be hidden or some tha
 
 HUGE thanks to underbent for his consistent updates to BH for slashdiablo, and for his wiki pages on how to configure BH. Check them out and customize it to whatever you want.
 
+Let me know of any questions or suggestions to improve. This config is just a guideline! Customize it however you want. I plan to make one or two different versions (one with zero clutter and possibly a 'lite' version with just minor aesthetic display and map changes).
+
 To use this config, simply copy and paste the big code block at the bottom of this page into your BH.cfg, overwriting everything below the line:
 
     Token DB:		tokens.db
