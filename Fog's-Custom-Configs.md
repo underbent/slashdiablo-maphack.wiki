@@ -23,7 +23,7 @@ It isn't _drastically_ different to the vanilla BH configuration, but here are t
 \*The following Normal and Exceptional items are still shown:
 * Common runeword bases: Broad Sword, Crystal Sword, Flail, Mage Plate
 * Good vendor trash: Magical Wands, Staves and Orbs 
-* Rares, Sets and Uniques
+* Rares, sets and uniques
 
 Please let me know if I've missed any items that shouldn't be hidden or some that should be. In any case, I have written my configuration so that it should be quite easy to add in any exceptions you desire.
 
