@@ -31,7 +31,10 @@ HUGE thanks to underbent for his consistent updates to BH for slashdiablo, and f
 
 _Fog, why do you write your code so scrappy and bloated? Most of this crap can be condensed into a few lines!!! Where's the elegance???_
 
-I tried to make it easy to identify what items are being hidden and to introduce your own exceptions. Also, I'm a physics student, not a programmer, when I write code all I care about is that it works.
+I tried to make it easy to identify what items are being hidden and to introduce your own exceptions. Also, I'm a physics student, not a programmer, when I write code all I care about is that it works. Maybe one day I'll condense it town into things like 
+
+    ItemDisplay[NORM NMAG !bsd !crs]:
+    ItemDisplay[NORM MAG !WP11 !WP12 !CL6]: 
 
 To use this config, simply copy and paste the big code block at the bottom of this page into your BH.cfg, overwriting everything below the line:
 
