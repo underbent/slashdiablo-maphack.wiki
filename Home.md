@@ -8,7 +8,7 @@ Welcome to the slashdiablo-maphack wiki!
 
 ---
 
-# User configurations
+### User Configurations
 
 If you have done any customization of your BH.cfg file, feel free to add it here so that others can use your changes.
 
