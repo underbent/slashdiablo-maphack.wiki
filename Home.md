@@ -6,6 +6,10 @@ Welcome to the slashdiablo-maphack wiki!
 
 [[Diablo 2 color palette used for color configuration|http://www.bikejr.com/diablo/mh/colorpalette.bmp]]
 
-# User configurations:
+---
+
+# User configurations
+
+If you have done any customization of your BH.cfg file, feel free to add it here so that others can use your changes.
 
 - [[Fog's Custom Configs|Fog's-Custom-Configs]]
