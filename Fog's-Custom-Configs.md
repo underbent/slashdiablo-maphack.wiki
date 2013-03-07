@@ -29,6 +29,10 @@ Please let me know if I've missed any items that shouldn't be hidden or some tha
 
 HUGE thanks to underbent for his consistent updates to BH for slashdiablo, and for his wiki pages on how to configure BH. Check them out and customize it to whatever you want.
 
+_Fog, why do you write your code so scrappy and bloated? Most of this crap can be condensed into a few lines!!! Where's the elegance???_
+
+I tried to make it easy to identify what items are being hidden and to introduce your own exceptions. Also, I'm a physics student, not a programmer, when I write code all I care about is that it works.
+
 To use this config, simply copy and paste the big code block at the bottom of this page into your BH.cfg, overwriting everything below the line:
 
     Token DB:		tokens.db
