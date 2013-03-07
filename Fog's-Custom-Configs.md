@@ -29,13 +29,6 @@ Please let me know if I've missed any items that shouldn't be hidden or some tha
 
 HUGE thanks to underbent for his consistent updates to BH for slashdiablo, and for his wiki pages on how to configure BH. Check them out and customize it to whatever you want.
 
-_Fog, why do you write your code so scrappy and bloated? Most of this crap can be condensed into a few lines!!! Where's the elegance???_
-
-I tried to make it easy to identify what items are being hidden and to introduce your own exceptions. Also, I'm a physics student, not a programmer, when I write code all I care about is that it works. Maybe one day I'll condense it town into things like 
-
-    ItemDisplay[NORM NMAG !bsd !crs]:
-    ItemDisplay[NORM MAG !WP11 !WP12 !CL6]: 
-
 To use this config, simply copy and paste the big code block at the bottom of this page into your BH.cfg, overwriting everything below the line:
 
     Token DB:		tokens.db
@@ -83,113 +76,10 @@ Alternatively, I've also put up a pastebin of my entire BH.cfg so you can just o
     // Magical Wands, Staves and Orbs (nice vendor trash)
 
     ItemDisplay[INF]:
-    ItemDisplay[WP1 NORM NMAG]:
-    ItemDisplay[WP2 !fla NORM NMAG]:
-    ItemDisplay[WP3 !bsd !crs NORM NMAG]:
-    ItemDisplay[WP4 NORM NMAG]:
-    ItemDisplay[WP5 NORM NMAG]:
-    ItemDisplay[WP6 NORM NMAG]:
-    ItemDisplay[WP7 NORM NMAG]:
-    ItemDisplay[WP8 NORM NMAG]:
-    ItemDisplay[WP9 NORM NMAG]:
-    ItemDisplay[WP10 NORM NMAG]:
-    ItemDisplay[WP11 NORM NMAG]:
-    ItemDisplay[WP12 NORM NMAG]:
-    ItemDisplay[WP13 NORM NMAG]:
-    ItemDisplay[CL1 NORM NMAG]:
-    ItemDisplay[CL2 NORM NMAG]:
-    ItemDisplay[CL3 NORM NMAG]:
-    ItemDisplay[CL4 NORM NMAG]:
-    ItemDisplay[CL5 NORM NMAG]:
-    ItemDisplay[CL6 NORM NMAG]:
-    ItemDisplay[CL7 NORM NMAG]:
-    ItemDisplay[EQ1 NORM NMAG]:
-    ItemDisplay[EQ2 NORM NMAG]:
-    ItemDisplay[EQ3 NORM NMAG]:
-    ItemDisplay[EQ4 NORM NMAG]:
-    ItemDisplay[EQ5 NORM NMAG]:
-    ItemDisplay[EQ6 NORM NMAG]:
-
-    ItemDisplay[WP1 EXC NMAG]:
-    ItemDisplay[WP2 EXC NMAG]:
-    ItemDisplay[WP3 EXC NMAG]:
-    ItemDisplay[WP4 EXC NMAG]:
-    ItemDisplay[WP5 EXC NMAG]:
-    ItemDisplay[WP6 EXC NMAG]:
-    ItemDisplay[WP7 EXC NMAG]:
-    ItemDisplay[WP8 EXC NMAG]:
-    ItemDisplay[WP9 EXC NMAG]:
-    ItemDisplay[WP10 EXC NMAG]:
-    ItemDisplay[WP11 EXC NMAG]:
-    ItemDisplay[WP12 EXC NMAG]:
-    ItemDisplay[WP13 EXC NMAG]:
-    ItemDisplay[CL1 EXC NMAG]:
-    ItemDisplay[CL2 EXC NMAG]:
-    ItemDisplay[CL3 EXC NMAG]:
-    ItemDisplay[CL4 EXC NMAG]:
-    ItemDisplay[CL5 EXC NMAG]:
-    ItemDisplay[CL6 EXC NMAG]:
-    ItemDisplay[CL7 EXC NMAG]:
-    ItemDisplay[EQ1 EXC NMAG]:
-    ItemDisplay[EQ2 !xtp EXC NMAG]:
-    ItemDisplay[EQ3 EXC NMAG]:
-    ItemDisplay[EQ4 EXC NMAG]:
-    ItemDisplay[EQ5 EXC NMAG]:
-    ItemDisplay[EQ6 EXC NMAG]:
-
-    ItemDisplay[WP1 NORM MAG]:
-    ItemDisplay[WP2 NORM MAG]:
-    ItemDisplay[WP3 NORM MAG]:
-    ItemDisplay[WP4 NORM MAG]:
-    ItemDisplay[WP5 NORM MAG]:
-    ItemDisplay[WP6 NORM MAG]:
-    ItemDisplay[WP7 NORM MAG]:
-    ItemDisplay[WP8 NORM MAG]:
-    ItemDisplay[WP9 NORM MAG]:
-    ItemDisplay[WP10 NORM MAG]:
-    //ItemDisplay[WP11 NORM MAG]:
-    //ItemDisplay[WP12 NORM MAG]:
-    ItemDisplay[WP13 NORM MAG]:
-    ItemDisplay[CL1 NORM MAG]:
-    ItemDisplay[CL2 NORM MAG]:
-    ItemDisplay[CL3 NORM MAG]:
-    ItemDisplay[CL4 NORM MAG]:
-    ItemDisplay[CL5 NORM MAG]:
-    ItemDisplay[CL6 NORM MAG]:
-    ItemDisplay[CL7 NORM MAG]:
-    ItemDisplay[EQ1 NORM MAG]:
-    ItemDisplay[EQ2 NORM MAG]:
-    ItemDisplay[EQ3 NORM MAG]:
-    ItemDisplay[EQ4 NORM MAG]:
-    ItemDisplay[EQ5 NORM MAG]:
-    ItemDisplay[EQ6 NORM MAG]:
-
-    ItemDisplay[WP1 EXC MAG]:
-    ItemDisplay[WP2 EXC MAG]:
-    ItemDisplay[WP3 EXC MAG]:
-    ItemDisplay[WP4 EXC MAG]:
-    ItemDisplay[WP5 EXC MAG]:
-    ItemDisplay[WP6 EXC MAG]:
-    ItemDisplay[WP7 EXC MAG]:
-    ItemDisplay[WP8 EXC MAG]:
-    ItemDisplay[WP9 EXC MAG]:
-    ItemDisplay[WP10 EXC MAG]:
-    //ItemDisplay[WP11 EXC MAG]:
-    //ItemDisplay[WP12 EXC MAG]:
-    ItemDisplay[WP13 EXC MAG]:
-    ItemDisplay[CL1 EXC MAG]:
-    ItemDisplay[CL2 EXC MAG]:
-    ItemDisplay[CL3 EXC MAG]:
-    ItemDisplay[CL4 EXC MAG]:
-    ItemDisplay[CL5 EXC MAG]:
-    //ItemDisplay[CL6 EXC MAG]:
-    ItemDisplay[CL7 EXC MAG]:
-    ItemDisplay[EQ1 EXC MAG]:
-    ItemDisplay[EQ2 EXC MAG]:
-    ItemDisplay[EQ3 EXC MAG]:
-    ItemDisplay[EQ4 EXC MAG]:
-    ItemDisplay[EQ5 EXC MAG]:
-    ItemDisplay[EQ6 EXC MAG]:
+    ItemDisplay[NORM NMAG !bsd !crs !fla]:
+    ItemDisplay[NORM MAG !WP11 !WP12 !CL6]:
+    ItemDisplay[EXC NMAG !xtp]:
+    ItemDisplay[EXC MAG !WP11 !WP12 !CL6]:
 
     // Show all gems as orange
 
