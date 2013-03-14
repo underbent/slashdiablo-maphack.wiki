@@ -23,10 +23,7 @@ It isn't _drastically_ different to the vanilla BH configuration, but here are t
 * Removal of the following clutter items: Keys, Arrows, Bolts, Antidote Potion, Thawing Potion, Stamina Potion, Strangling Gas Potion, Rancid Gas Potion, Choking Gas Potion, Fulminating Potion, Oil Potion, Exploding Potion. Please note you can still purchase and use all of these items if you wish (there will just be no text where their name usually is)
 * †Removal of ALMOST ALL* inferior, normal and magic types of Normal and Exceptional items*
 
-\*The following Normal and Exceptional items are still shown:
-* Common runeword bases: Broad Sword, Crystal Sword, Flail, Mage Plate
-* Good vendor trash: Magical Wands, Scepters, Staves and Orbs 
-* Rares, sets and uniques
+\*Please check the config file to see what is shown (mainly runeword bases and vendor trash)
 
 Please let me know if I've missed any items that shouldn't be hidden or some that should be. In any case, I have written my configuration so that it should be quite easy to add in any exceptions you desire.
 
@@ -42,7 +39,7 @@ Seeing as there are now multiple revisions (and will be in the future), I am jus
 
 **NEWEST**
 
-[Revision 3](http://pastebin.com/RN7U9xNh)
+[Revision 3](http://pastebin.com/SdjTgj4K)
 
 [Lite Revision 1](http://pastebin.com/2aWPUCB1)
 
