@@ -33,6 +33,30 @@ Let me know of any questions or suggestions to improve. This config is just a gu
 
 Modify it to your heart's content, everyone has their own personal preferences and won't like everything in these configs. Have a read of underbent's Item Display wiki if you're unsure of how. 
 
+**MODIFYING**
+
+Want gems to still display their type (i.e. Flawless Amethyst instead of Flawless)? 
+
+Simply change the text in the appropriate lines to %NAME%. For example, amethysts (157, 128 in lite):
+
+    // Amethysts
+    ItemDisplay[gcv]: %PURPLE%o %WHITE%Chipped
+    ItemDisplay[gfv]: %PURPLE%o %WHITE%Flawed
+    ItemDisplay[gsv]: %PURPLE%o %WHITE%Normal
+    ItemDisplay[gzv]: %PURPLE%o %WHITE%Flawless
+    ItemDisplay[gpv]: %PURPLE%o %WHITE%Perfect
+
+Becomes:
+
+    // Amethysts
+    ItemDisplay[gcv]: %PURPLE%o %WHITE%%NAME%
+    ItemDisplay[gfv]: %PURPLE%o %WHITE%%NAME%
+    ItemDisplay[gsv]: %PURPLE%o %WHITE%%NAME%
+    ItemDisplay[gzv]: %PURPLE%o %WHITE%%NAME%
+    ItemDisplay[gpv]: %PURPLE%o %WHITE%%NAME%
+
+Pit of a pain in the ass, yes, but to keep the colour coded indicator it must (*I think*) be done this way. Alternatively, you can remove the entire gem section to remove colour coding.
+
 **INSTALLING**
 
 Seeing as there are now multiple revisions (and will be in the future), I am just going to put up pastebins for each BH.cfg, instead of bulkily posting the code here. Just overwrite your current BH.cfg (or if you know what you are doing, paste the appropriate sections and modify it to your liking).
