@@ -1,3 +1,5 @@
+**There is now a lite version, which does not hide items other than misc. potions and quivers but just adds aesthetic changes. Changes marked with † on the list below DO NOT occur in the lite version.**
+
 This is the custom BH item display configuration I have been using for the new ladder. Some of you may think you already have your hands on it, but this one is the newest revision and has fixed a few problems. 
 
 Well, what does it do?
@@ -13,13 +15,13 @@ It isn't _drastically_ different to the vanilla BH configuration, but here are t
 * All runes are shown in orange with the following indicators:
 * Grey: El -> Fal, Red: Lem -> Vex, Purple: Ohm -> Zod
 * All runes above Lem (inclusive) appear on the minimap as an orange square
-* All rare, set and unique items appear on the minimap and have the following indicators:
+* †All rare, set and unique items appear on the minimap and have the following indicators:
 * Grey: Normal, Red: Exceptional, Purple: Elite
-* All charms and jewels appear on the minimap as a blue square
+* †All charms and jewels appear on the minimap as a blue square
 * Charms and jewels have their ILVL's shown in white text for better visibility
 * Minor aesthetic changes in regards to ILVL, eth and rune number placement
 * Removal of the following clutter items: Keys, Arrows, Bolts, Antidote Potion, Thawing Potion, Stamina Potion, Strangling Gas Potion, Rancid Gas Potion, Choking Gas Potion, Fulminating Potion, Oil Potion, Exploding Potion. Please note you can still purchase and use all of these items if you wish (there will just be no text where their name usually is)
-* Removal of ALMOST ALL* inferior, normal and magic types of Normal and Exceptional items*
+* †Removal of ALMOST ALL* inferior, normal and magic types of Normal and Exceptional items*
 
 \*The following Normal and Exceptional items are still shown:
 * Common runeword bases: Broad Sword, Crystal Sword, Flail, Mage Plate
@@ -41,6 +43,8 @@ Seeing as there are now multiple revisions (and will be in the future), I am jus
 **NEWEST**
 
 [Revision 3](http://pastebin.com/RN7U9xNh)
+
+[Lite Revision 1](http://pastebin.com/2aWPUCB1)
 
 Old
 
