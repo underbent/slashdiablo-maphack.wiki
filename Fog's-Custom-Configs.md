@@ -32,6 +32,8 @@ HUGE thanks to underbent for his consistent updates to BH for slashdiablo, and f
 
 Let me know of any questions or suggestions to improve. This config is just a guideline! Customize it however you want. I plan to make one or two different versions (one with zero clutter and possibly a 'lite' version with just minor aesthetic display and map changes).
 
+Modify it to your heart's content, everyone has their own personal preferences and won't like everything in these configs. Have a read of underbent's Item Display wiki if you're unsure of how. 
+
 **INSTALLING**
 
 Seeing as there are now multiple revisions (and will be in the future), I am just going to put up pastebins for each BH.cfg, instead of bulkily posting the code here. Just overwrite your current BH.cfg (or if you know what you are doing, paste the appropriate sections and modify it to your liking).
