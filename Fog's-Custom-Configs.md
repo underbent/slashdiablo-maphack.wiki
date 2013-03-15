@@ -63,7 +63,7 @@ Seeing as there are now multiple revisions (and will be in the future), I am jus
 
 **NEWEST**
 
-[Revision 3.2](http://pastebin.com/3DtwMhxT)
+[Revision 3.3](http://pastebin.com/cZ2eg42f)
 
 [Lite Revision 1](http://pastebin.com/2aWPUCB1)
 
