@@ -54,7 +54,7 @@ To:
     ItemDisplay[RUNE>27]: %PURPLE%0 %ORANGE%%RUNENAME% Rune (%RUNENUM%)%MAP%
     ItemDisplay[RUNE>19]: %RED%0 %ORANGE%%RUNENAME% Rune (%RUNENUM%)%MAP%
 
-Want gems to still display their type (i.e. Flawless Amethyst instead of Flawless)? 
+Want gems to still display their type (i.e. Flawless Amethyst instead of Flawless)? You will have to go through an edit each gem line. Here's an example for changing amethysts. 
 
 Change (156-161, Lite 128-133):
 
