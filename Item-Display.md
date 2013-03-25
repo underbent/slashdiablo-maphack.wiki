@@ -115,6 +115,7 @@ Several conditions let you match items of certain quality:
 - UNI: matches unique items
 - NMAG: matches nonmagical (white/gray) items
 - ETH: matches ethereal items
+- RW: matches runewords
 
 For example, to write all unique ethereal item names in purple, do this:
 
@@ -190,20 +191,42 @@ The "RUNE" condition can be used to match different types of runes based on the 
 
     ItemDisplay[RUNE>19]: %PURPLE%%RUNENUM% - %RUNENAME%
 
-To display all flawless and perfect gems in purple:
+The "GEM" condition will match based on gem quality (1=chipped, 5=perfect). To display all flawless and perfect gems in purple:
 
     ItemDisplay[GEM>3]: %PURPLE%%NAME%
 
-## Class Skills
+The "GEMTYPE" condition will match on the type of the gem, based on this list: [gem types](Gem-Types). To match all perfect diamonds:
 
-Matching individual skills is a bit more complicated. First, look up the number of the skill on this page: [skills list](Skills). For example, Battle Orders is skill number 149. So to display barbarian helms capable of 3os with +3 to BO in purple:
+    ItemDisplay[GEM=5 GEMTYPE=2]: ...
+
+## Skills
+
+It is possible to match bonuses to all skills, bonuses to class skills, bonuses to particular skill trees, and bonuses to individual skills.
+
+### All Skills
+
+To match all items with +2 or more to all skills:
+
+    ItemDisplay[ALLSK>1]: ...
+
+### Class Skills
+
+Find the number of the class from this page: [class list](Classes); next, append that number to "CLSK". This will match grand matron bows with +2/+3 to amazon skills (class number 0 from the list):
+
+    ItemDisplay[amc CLSK0>1]: ...
+
+### Skill Tabs
+
+Find the number of the skill tab here: [skill tabs](Skill-Tabs); then append it to "TABSK". So to match all items with +1 or more to warcries (#34 from that list):
+
+    ItemDisplay[TABSK34>0]: ...
+
+### Individual Skills
+
+Look up the number of the skill on this page: [skills list](Skills). For example, Battle Orders is skill number 149. So to display barbarian helms capable of 3os with +3 to BO in purple:
 
     ItemDisplay[CL2 ILVL>25 SOCK=0 NMAG SK149>2]: %PURPLE%%NAME%
     ItemDisplay[CL2 SOCK=3 NMAG SK149>2]: %PURPLE%%NAME%
-
-Use "CLSK" instead of "SK" to match bonuses to class skills (0=amazon, 1=sorceress, 2=necromancer, 3=paladin, 4=barbarian, 5=druid, 6=assassin) rather than individual skills. This will match grand matron bows with +2/+3 to amazon skills:
-
-    ItemDisplay[amc CLSK0>1]: %PURPLE%%NAME%
 
 ## Other Conditions
 
