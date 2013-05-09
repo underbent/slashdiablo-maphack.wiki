@@ -1,0 +1,115 @@
+This is a version of Fog's configuration that I have been tweaking for my personal use.  It's still a work in progress so there will probably be daily updates for the next few days.
+
+**Download Here**
+
+[v1.0.1](http://pastebin.com/LaY8pCy4)
+
+*What does this config do?*
+
+Currently it does everything in Fogs Rev 4.0.  The main difference is that Fog's config will display all unique and set items of exceptional/elite quality on the map, while mine should only display uniques/sets worth picking up.
+
+*Changes from Fog's*
+
+* Lem-Ist are now red on the map.  Previously Lem-Ohm
+* Gul-Zod are now purple on the map.  Previously Lo-Zod
+* Fix - **Magical** Eth Great Poleaxe, Giant Thresher, Thresher, Cryptic Axes appearing as possible Infinity bases on the map.
+* Fix - **Magical** Eth Elite armors appearing as possible ebug candidates.
+* Reworked what items will appear on the map.
+
+### Complete list of Uniques and Sets that appear on the map.
+Please review prior to using.
+
+*Helmets*
+
+* Vampire Gaze
+* Shako
+* Nightwings/Veil of Steel*
+* Crown of Ages*
+* Andariel's
+* Giant Skull
+* Griffons*
+* Griswolds
+* Mav'inas
+* Jalals
+* Arreats
+
+*Body Armor*
+
+* Viper Magi
+* Eth Duriel's Shell
+* Ormus Robes
+* Arkaine's Valor
+* Eth Arkain's Valor*
+* Tyraels/Templars*
+* IK Armor
+* Tal Rasha Armor
+
+*Shields*
+
+* Stormshield
+* Herald of Zakarum
+* Griswold
+* Homunculous
+
+*Gloves*
+
+* Dracul's Grasp
+* Steelrend
+
+*Boots*
+
+* Waterwalk
+* War Travelers
+* Gore Riders
+* Marrowwalk
+* Treks
+* Eth Treks*
+* Shadow Dancer
+
+*Belts*
+
+* Arachnid
+* Verdungo
+
+*Weapons*
+
+* Eth Runemaster
+* Heaven's Light
+* Death Cleaver
+* Eth Death Cleaver*
+* Stormlash
+* Eth Reaper's Toll
+* Eth Tomb Reaver*
+* Windforce
+* Death's Web*
+* Astreons
+* Bartucs
+* Eshutas
+* Fathom*
+* Titans
+* Thunderstroke
+
+*Misc*
+
+* Unique Rings
+* Unique Amulets
+* Facets
+* Torches
+* Annis
+
+*Optional Items* - Currently commented out
+* Skullders
+* Chance Guards
+* MageFists
+* Lidless
+
+**Change list**
+
+1.0
+
+* Initial Release
+
+1.0.1
+
+* Began removed some of Fog's old stuff that was commented out
+* Fixed Set amulets displaying green% in the item name. missing %
