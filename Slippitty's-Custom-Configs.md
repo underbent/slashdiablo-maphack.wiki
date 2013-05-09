@@ -84,6 +84,7 @@ Please review prior to using.
 * Death's Web*
 * Astreons
 * Bartucs
+* Occy
 * Eshutas
 * Fathom*
 * Titans
@@ -102,6 +103,8 @@ Please review prior to using.
 * Chance Guards
 * MageFists
 * Lidless
+
+*Will have an orange square appear instead of gold.
 
 **Change list**
 
