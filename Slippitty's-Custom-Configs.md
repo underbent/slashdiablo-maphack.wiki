@@ -12,8 +12,8 @@ Currently it does everything in Fogs Rev 4.0.  The main difference is that Fog's
 
 * Lem-Ist are now red on the map.  Previously Lem-Ohm
 * Gul-Zod are now purple on the map.  Previously Lo-Zod
-* Fix - **Magical** Eth Great Poleaxe, Giant Thresher, Thresher, Cryptic Axes appearing as possible Infinity bases on the map.
-* Fix - **Magical** Eth Elite armors appearing as possible ebug candidates.
+* Fix - **Magical** Eth Great Poleaxe, Giant Thresher, Thresher, Cryptic Axes wont appear map anymore.
+* Fix - **Magical** Eth Elite armors wont appear on map anymore.
 * Reworked what items will appear on the map.
 
 ### Complete list of Uniques and Sets that appear on the map.
