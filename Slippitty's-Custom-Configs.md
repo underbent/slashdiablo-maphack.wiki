@@ -2,7 +2,9 @@ This is a version of Fog's configuration that I have been tweaking for my person
 
 **Download Here**
 
-[v1.0.1](http://pastebin.com/LaY8pCy4)
+[v1.0.2](http://pastebin.com/sY8eURis) - Newest
+[v1.0.1](http://pastebin.com/LaY8pCy4) - old
+
 
 *What does this config do?*
 
@@ -108,11 +110,15 @@ Please review prior to using.
 
 **Change list**
 
-1.0
+1.0.2
 
-* Initial Release
+* Fixed Bartucs not appearing on map.  Broken Item code?
 
 1.0.1
 
 * Began removed some of Fog's old stuff that was commented out
 * Fixed Set amulets displaying green% in the item name. missing %
+
+1.0
+
+* Initial Release
