@@ -13,3 +13,4 @@ Welcome to the slashdiablo-maphack wiki!
 If you have done any customization of your BH.cfg file, feel free to add it here so that others can use your changes.
 
 - [[Fog's Custom Configs|Fog's-Custom-Configs]]
+- [[Slippitty's Custom Configs|Slippitty's-Custom-Configs]]
