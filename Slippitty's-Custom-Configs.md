@@ -111,6 +111,12 @@ Please review prior to using.
 
 **Change list**
 
+1.0.3
+
+* Added Giant Thresher bases to map
+* Fixed Ebug line
+* Facets & Gheeds now appear gold on the map.
+
 1.0.2
 
 * Fixed Bartucs not appearing on map.  Broken Item code?
