@@ -2,7 +2,9 @@ This is a version of Fog's configuration that I have been tweaking for my person
 
 **Download Here**
 
-[v1.0.2](http://pastebin.com/sY8eURis) - Newest
+[v1.0.3](http://pastebin.com/UNMG8Cbr) - Newest
+
+[v1.0.2](http://pastebin.com/sY8eURis) - old
 
 [v1.0.1](http://pastebin.com/LaY8pCy4) - old
 
