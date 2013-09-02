@@ -139,7 +139,7 @@ For conditions like SOCK that compare with a number, you can use <, >, or =.
 
 ### Class Specific Items
 
-There are actions to refer to class specific items:
+There are conditions that refer to class specific items:
 
 - CL1: druid pelts
 - CL2: barbarian helms
@@ -177,6 +177,7 @@ To display all ethereal paladin shields in purple, use this line:
 - EQ4: gloves
 - EQ5: boots
 - EQ6: belts
+- EQ7: circlets
 
 To display ethereal elite polearms capable of 4+ sockets in purple, use these two lines in BH.cfg:
 
