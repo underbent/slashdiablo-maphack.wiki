@@ -103,6 +103,24 @@ To prepend "Ninja" to every item name in the game, use this rule:
 
     ItemDisplay[]: Ninja %NAME%
 
+## Logical Operators
+
+Often you will want to match multiple conditions. This rule will match any item that satisfies both CONDITION1 and CONDITION2 (since no logical operators are given, the conditions are implicitly ANDed together):
+
+    ItemDisplay[CONDITON1 CONDITION2]: ...
+
+For more complicated conditions, you can use the following logical operators:
+
+- AND
+- OR
+- ! (logical negation)
+
+The previous rule is exactly equivalent to this one:
+
+    ItemDisplay[CONDITON1 AND CONDITION2]: ...
+
+You can also use parentheses to group conditions. See below for examples of these logical operators.
+
 ## Item Quality
 
 Several conditions let you match items of certain quality:
@@ -120,14 +138,6 @@ Several conditions let you match items of certain quality:
 For example, to write all unique ethereal item names in purple, do this:
 
     ItemDisplay[ETH UNI]: %PURPLE%%NAME%
-
-## Sockets
-
-You can match items with a certain number of sockets. To display all items with more than 4 sockets in green:
-
-    ItemDisplay[SOCK>4]: %GREEN%%NAME%
-
-For conditions like SOCK that compare with a number, you can use <, >, or =.
 
 ## Item Groups
 
@@ -179,12 +189,19 @@ To display all ethereal paladin shields in purple, use this line:
 - EQ6: belts
 - EQ7: circlets
 
-To display ethereal elite polearms capable of 4+ sockets in purple, use these two lines in BH.cfg:
+To display ethereal elite polearms capable of 4+ sockets in purple, use this line in BH.cfg:
 
-    ItemDisplay[WP8 ETH ELT NMAG SOCK=0 !7o7]: %PURPLE%%NAME%
-    ItemDisplay[WP8 ETH ELT NMAG SOCK>3]: %PURPLE%%NAME%
+    ItemDisplay[WP8 ETH ELT NMAG (SOCK=0 OR SOCK>3) !7o7]: %PURPLE%%NAME%
 
-The exclamation point represents logical negation, which in this case means not matching item code 7o7 (ogre axe).
+The exclamation point prevents matching item code 7o7 (ogre axe), which can only have 3 sockets.
+
+## Sockets
+
+You can match items with a certain number of sockets. To display all items with more than 4 sockets in green:
+
+    ItemDisplay[SOCK>4]: %GREEN%%NAME%
+
+For conditions like SOCK that compare with a number, you can use <, >, or =.
 
 ## Runes and Gems
 
@@ -226,8 +243,7 @@ Find the number of the skill tab here: [skill tabs](Skill-Tabs); then append it 
 
 Look up the number of the skill on this page: [skills list](Skills). For example, Battle Orders is skill number 149. So to display barbarian helms capable of 3os with +3 to BO in purple:
 
-    ItemDisplay[CL2 ILVL>25 SOCK=0 NMAG SK149>2]: %PURPLE%%NAME%
-    ItemDisplay[CL2 SOCK=3 NMAG SK149>2]: %PURPLE%%NAME%
+    ItemDisplay[CL2 ((ILVL>25 SOCK=0) OR SOCK=3) NMAG SK149>2]: %PURPLE%%NAME%
 
 ## Other Conditions
 
@@ -300,8 +316,7 @@ Here is a sample configuration file containing some basic rules that display cer
     ItemDisplay[]: %NAME% L%ILVL%%CONTINUE%
 
     // Polearms
-    ItemDisplay[WP8 ETH ELT NMAG SOCK=0 !7o7]: %PURPLE%%NAME%
-    ItemDisplay[WP8 ETH ELT NMAG SOCK>3]: %PURPLE%%NAME%
+    ItemDisplay[WP8 ETH ELT NMAG (SOCK=0 OR SOCK>3) !7o7]: %PURPLE%%NAME%
 
     // Body armor
     ItemDisplay[EQ2 ELT ETH NMAG !SUP SOCK=0]: %PURPLE%%NAME%
@@ -315,27 +330,20 @@ Here is a sample configuration file containing some basic rules that display cer
     ItemDisplay[CL3 ELT !ETH NMAG RES>39 !SOCK=1 !SOCK=2]: %PURPLE%%NAME%
 
     // Barb helms with +3 BO
-    ItemDisplay[CL2 ILVL>25 SOCK=0 NMAG SK149>2]: %PURPLE%%NAME%
-    ItemDisplay[CL2 SOCK=3 NMAG SK149>2]: %PURPLE%%NAME%
+    ItemDisplay[CL2 ((ILVL>25 SOCK=0) OR SOCK=3) NMAG SK149>2]: %PURPLE%%NAME%
 
     // Druid pelts with +3 tornado
-    ItemDisplay[CL1 ILVL>25 SOCK=0 NMAG SK245>2]: %PURPLE%%NAME%
-    ItemDisplay[CL1 SOCK=3 NMAG SK245>2]: %PURPLE%%NAME%
+    ItemDisplay[CL1 ((ILVL>25 SOCK=0) OR SOCK=3) NMAG SK245>2]: %PURPLE%%NAME%
 
     // Wands with BS/BS capable of 2os
     ItemDisplay[WP12 !wnd !9wn !ywn NMAG !SOCK=1 SK84>1 SK93>1]: %PURPLE%%NAME%
 
     // Leaf/memory bases
-    ItemDisplay[WP11 NMAG SOCK=0 SK52>2]: %PURPLE%%NAME%
-    ItemDisplay[WP11 NMAG SOCK=2 SK52>2]: %PURPLE%%NAME%
-    ItemDisplay[WP11 NMAG SOCK=0 SK58>2]: %PURPLE%%NAME%
-    ItemDisplay[WP11 NMAG SOCK=4 SK58>2]: %PURPLE%%NAME%
+    ItemDisplay[WP11 NMAG (SOCK=0 OR SOCK=2) SK52>2]: %PURPLE%%NAME%
+    ItemDisplay[WP11 NMAG (SOCK=0 OR SOCK=4) SK58>2]: %PURPLE%%NAME%
 
     // Grand matron bows
-    ItemDisplay[amc SOCK=0 NMAG !SUP CLSK0=3]: %PURPLE%%NAME%
-    ItemDisplay[amc SOCK=4 NMAG CLSK0=3]: %PURPLE%%NAME%
+    ItemDisplay[amc ((SOCK=0 !SUP) OR SOCK=4) NMAG CLSK0=3]: %PURPLE%%NAME%
 
     // Monarch shields
-    ItemDisplay[uit SOCK=0 NMAG DEF>145]: %PURPLE%%NAME%
-    ItemDisplay[uit SOCK=4 NMAG DEF>145]: %PURPLE%%NAME%
-
+    ItemDisplay[uit (SOCK=0 OR SOCK=4) NMAG DEF>145]: %PURPLE%%NAME%
