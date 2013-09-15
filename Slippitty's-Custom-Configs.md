@@ -2,7 +2,15 @@ This is a version of Fog's configuration that I have been tweaking for my person
 
 **Download Here**
 
-[v1.0.3](http://pastebin.com/UNMG8Cbr) - Newest
+Version J - _Junk edition_ - Low level whites, blues, bolts, arrows & skeleton keys are no longer hidden.  Useful when starting out or searching for LLD bases.
+
+[v1.0.4](http://pastebin.com/wUNhd75P) - Newest
+
+[v1.0.4J] (http://pastebin.com/igQcawiU) - Newest
+
+***
+
+[v1.0.3](http://pastebin.com/UNMG8Cbr) - old
 
 [v1.0.2](http://pastebin.com/sY8eURis) - old
 
@@ -112,6 +120,10 @@ Please review prior to using.
 *Will have an orange square appear instead of gold.
 
 **Change list**
+
+1.0.4
+
+* Keys now appear on the map
 
 1.0.3
 
