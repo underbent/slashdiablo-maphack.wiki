@@ -22,11 +22,13 @@ The simplest rule has no conditions and no actions:
 
     ItemDisplay[]:
 
-This rule will match every item in the game, and will prevent the client from showing that item. (So when you hit the alt key, you will see nothing other than gold stacks.) Be careful when using rules with no actions, as they can cause unexpected effects. For example, if you have a rule with no actions that matches health potions, they will effectively be invisible to you and you will not be able to see the potions on your belt.
-
-Next is another simple rule that matches every item in the game, and gives them all the same name:
+This rule will match every item in the game, and will prevent the client from showing that item. (So when you hit the alt key, you will see nothing other than gold stacks.) Next is another simple rule that matches every item in the game, and gives them all the same name:
 
     ItemDisplay[]: Wirt's Other Leg
+
+## Rules with No Actions
+
+In version 0.1.4, items matching rules with no actions would still be visible on the ground, but their names were changed to a single space. As of version 0.1.5, this is no longer true; these items are actually filtered out by the game client. As far as your game is concerned, the items do not exist. This is useful for reducing ground clutter from small gold stacks, junk items, etc. But be careful when using rules like this, as they can cause unexpected effects. For example, if you have a rule with no actions that matches health potions, they will effectively be invisible to you and you will not be able to see the potions on your own belt.
 
 ## Item Codes
 
