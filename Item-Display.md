@@ -22,11 +22,11 @@ The simplest rule has no conditions and no actions:
 
     ItemDisplay[]:
 
-This rule will match every item in the game, and will blank out each item's name. (So when you hit the alt key, you will see nothing other than gold stacks.) Next is another simple rule that matches every item in the game, and gives them all the same name:
+This rule will match every item in the game, and will prevent the client from showing that item. (So when you hit the alt key, you will see nothing other than gold stacks.) Be careful when using rules with no actions, as they can cause unexpected effects. For example, if you have a rule with no actions that matches health potions, they will effectively be invisible to you and you will not be able to see the potions on your belt.
+
+Next is another simple rule that matches every item in the game, and gives them all the same name:
 
     ItemDisplay[]: Wirt's Other Leg
-
-Note that gold stacks are not considered items by the game client, so they are unaffected by anything described here.
 
 ## Item Codes
 
@@ -205,7 +205,7 @@ You can match items with a certain number of sockets. To display all items with 
 
 For conditions like SOCK that compare with a number, you can use <, >, or =.
 
-## Runes and Gems
+## Runes, Gems, and Gold
 
 The "RUNE" condition can be used to match different types of runes based on the rune number. To display runes Lem and higher in purple "20 - Lem" format:
 
@@ -218,6 +218,12 @@ The "GEM" condition will match based on gem quality (1=chipped, 5=perfect). To d
 The "GEMTYPE" condition will match on the type of the gem, based on this list: [gem types](Gem-Types). To match all perfect diamonds:
 
     ItemDisplay[GEM=5 GEMTYPE=2]: ...
+
+To block the game from showing any gold stacks smaller than 1000:
+
+    ItemDisplay[GOLD<1000]:
+
+Unlike other conditions, GOLD can *only* be used to filter out small stacks. It cannot currently be used to change the color or show stacks of certain sizes on the map.
 
 ## Skills
 
