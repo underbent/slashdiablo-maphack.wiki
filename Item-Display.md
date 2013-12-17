@@ -16,7 +16,7 @@ To use Advanced Item Display, you will configure one or more rules in BH.cfg. Ea
 
 The CONDITIONS specify a set of conditions an item must satisfy, and ACTIONS specify the actions taken when a matching item is found. The most basic type of action is to simply enter the name you want to see when viewing that item. If you leave the CONDITIONS empty, the rule will match all items. If you leave the ACTIONS empty, the rule will blank out the names of any matching items.
 
-You will normally have multiple rules in your configuration file. The first rule that matches a given item is the one that will be used to display that item.
+You will normally have multiple rules in your configuration file. The first rule that matches a given item is the one that will be used to display that item (with one exception, the %CONTINUE% action, described below).
 
 The simplest rule has no conditions and no actions:
 
@@ -28,7 +28,7 @@ This rule will match every item in the game, and will prevent the client from sh
 
 ## Rules with No Actions
 
-In version 0.1.4, items matching rules with no actions would still be visible on the ground, but their names were changed to a single space. As of version 0.1.5, this is no longer true; these items are actually filtered out by the game client. As far as your game is concerned, the items do not exist. This is useful for reducing ground clutter from small gold stacks, junk items, etc. But be careful when using rules like this, as they can cause unexpected effects. For example, if you have a rule with no actions that matches health potions, they will effectively be invisible to you and you will not be able to see the potions on your own belt.
+In version 0.1.4, items matching rules with no actions were still visible on the ground, but their names were changed to a single space. As of version 0.1.5, this is no longer true; these items are actually filtered out by the game client. As far as your game is concerned, the items do not exist. This is useful for reducing ground clutter from small gold stacks, junk items, etc. But be careful when using rules like this, as they can cause unexpected effects. For example, if you have a rule with no actions that matches health potions, they will effectively be invisible to you and you will not be able to see the potions on your own belt.
 
 ## Item Codes
 
@@ -286,12 +286,12 @@ Here is a sample configuration file containing some basic rules that display cer
     ItemDisplay[vps]: Stam
     ItemDisplay[yps]: Anti
     ItemDisplay[wms]: Thaw
-    ItemDisplay[gps]: Ranc
-    ItemDisplay[ops]: Oil
-    ItemDisplay[gpm]: Chok
-    ItemDisplay[opm]: Expl
-    ItemDisplay[gpl]: Stra
-    ItemDisplay[opl]: Fulm
+    ItemDisplay[gps]:
+    ItemDisplay[ops]:
+    ItemDisplay[gpm]:
+    ItemDisplay[opm]:
+    ItemDisplay[gpl]:
+    ItemDisplay[opl]:
     ItemDisplay[hp1]: %RED%**%WHITE%Min Heal
     ItemDisplay[hp2]: %RED%**%WHITE%Lt Heal
     ItemDisplay[hp3]: %RED%**%WHITE%Heal
