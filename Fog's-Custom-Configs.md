@@ -1,3 +1,5 @@
+**This is slightly incompatible with 1.0.5 which was released recently, new configs will be uploaded soon.**
+
 **There is now a lite version, which does not hide items other than misc. potions and quivers but just adds aesthetic changes. Changes marked with † on the list below DO NOT occur in the lite version.**
 
 This is the custom BH item display configuration I have been using for the new ladder. I've been updating regularly to correct mistakes and improve it, so check back often.
