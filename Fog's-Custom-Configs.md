@@ -1,4 +1,4 @@
-**This is slightly incompatible with 1.0.5 which was released recently, new configs will be uploaded soon.**
+**Some of the information on this page may be a little outdated for BH 0.1.5 of which one revision (5.0) has been made for use in early ladder.**
 
 **There is now a lite version, which does not hide items other than misc. potions and quivers but just adds aesthetic changes. Changes marked with † on the list below DO NOT occur in the lite version.**
 
@@ -84,11 +84,17 @@ Seeing as there are now multiple revisions (and will be in the future), I am jus
 
 **NEWEST**
 
+0.1.5:
+
+[Revision 5.0](http://pastebin.com/HbpY8wLK)
+
+Old
+
+0.1.4:
+
 [Revision 4.0](http://pastebin.com/bPwSTV8X)
 
 [Lite Revision 2.0](http://pastebin.com/v9XKr97S)
-
-Old
 
 [Revision 3.4](http://pastebin.com/y8q9uxPV)
 
