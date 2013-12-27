@@ -4,11 +4,15 @@ This is a version of Fog's configuration that I have been tweaking for my person
 
 Version J - _Junk edition_ - Low level whites, blues, bolts, arrows & skeleton keys are no longer hidden.  Useful when starting out or searching for LLD bases.
 
-[v1.0.5](http://pastebin.com/Hh3YChmU) - Newest
+[v1.0.6](http://pastebin.com/11c7jjve) - Newest
 
-[v1.0.5J] (http://pastebin.com/EGAZ7rQn) - Newest
+[v1.0.6J] (http://pastebin.com/FXhTRkRM) - Newest
 
 ***
+
+[v1.0.5](http://pastebin.com/Hh3YChmU)
+
+[v1.0.5J] (http://pastebin.com/EGAZ7rQn)
 
 [v1.0.4](http://pastebin.com/wUNhd75P)
 
@@ -124,6 +128,11 @@ Please review prior to using.
 *Will have an orange square appear instead of gold.
 
 **Change list**
+
+1.0.6
+
+* Fixed Double 0 on rare rings, amulets, circlets, naj circlet & bartucs.
+* Added +3 BO helms for minimapped socketables
 
 1.0.5
 
