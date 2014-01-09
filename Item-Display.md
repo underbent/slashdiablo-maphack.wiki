@@ -119,6 +119,10 @@ To show an item's item code, use the following rule:
 
     ItemDisplay[]: %NAME% [%CODE%]
 
+To add the number of sockets to item names, this would work:
+
+    ItemDisplay[]: %NAME% -%SOCKETS%-
+
 ## Logical Operators
 
 Often you will want to match multiple conditions. This rule will match any item that satisfies both CONDITION1 and CONDITION2 (since no logical operators are given, the conditions are implicitly ANDed together):
