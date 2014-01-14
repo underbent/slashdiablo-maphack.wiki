@@ -1,5 +1,3 @@
-This is a version of Fog's configuration that I have been tweaking for my personal use.  It's still a work in progress so there will probably be daily updates for the next few days.
-
 **Download Here**
 
 Version J - _Junk edition_ - Low level whites, blues, bolts, arrows & skeleton keys are no longer hidden.  Useful when starting out or searching for LLD bases.
@@ -31,20 +29,20 @@ Currently it does everything in Fogs Rev 4.0.  The main difference is that Fog's
 
 *Changes from Fog's*
 
-* Lem-Ist are now red on the map.  Previously Lem-Ohm
-* Gul-Zod are now purple on the map.  Previously Lo-Zod
+* Lem-Gul are now red on the map.  Previously Lem-Ohm
+* Vex-Zod are now purple on the map.  Previously Lo-Zod
 * Fix - **Magical** Eth Great Poleaxe, Giant Thresher, Thresher, Cryptic Axes wont appear map anymore.
 * Fix - **Magical** Eth Elite armors wont appear on map anymore.
 * Reworked what items will appear on the map.
 
 ### Complete list of Uniques and Sets that appear on the map.
-Please review prior to using.
+Review prior to using.
 
 *Helmets*
 
 * Vampire Gaze
 * Shako
-* Nightwings/Veil of Steel*
+* Nightwings/Veil of Steel
 * Crown of Ages*
 * Andariel's
 * Giant Skull
@@ -60,7 +58,6 @@ Please review prior to using.
 * Eth Duriel's Shell
 * Ormus Robes
 * Arkaine's Valor
-* Eth Arkain's Valor*
 * Tyraels/Templars*
 * IK Armor
 * Tal Rasha Armor
@@ -89,7 +86,7 @@ Please review prior to using.
 
 *Belts*
 
-* Arachnid
+* Arachnid*
 * Verdungo
 
 *Weapons*
@@ -119,15 +116,17 @@ Please review prior to using.
 * Torches
 * Annis
 
-*Optional Items* - Currently commented out
-* Skullders
-* Chance Guards
-* MageFists
-* Lidless
-
 *Will have an orange square appear instead of gold.
 
 **Change list**
+
+2.0
+
+* Enchant & BO Notification now on by default
+* 15ed Monarchs now appear on map
+* Memory & Leaf bases now appear on map
+* Revised mapped uniques to use OR operators shortening the cfg
+* Gul demoted to red map square
 
 1.0.6
 
@@ -155,8 +154,8 @@ Please review prior to using.
 
 1.0.1
 
-* Began removed some of Fog's old stuff that was commented out
-* Fixed Set amulets displaying green% in the item name. missing %
+* Removed some of Fog's old stuff that was commented out
+* Fixed Set amulets displaying green% in the item name.
 
 1.0
 
