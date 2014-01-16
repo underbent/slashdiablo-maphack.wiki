@@ -96,7 +96,6 @@ Review prior to using.
 *Weapons*
 
 * Eth Runemaster
-* Heaven's Light
 * Death Cleaver
 * Eth Death Cleaver*
 * Stormlash
