@@ -2,11 +2,15 @@
 
 Version J - _Junk edition_ - Low level whites, blues, bolts, arrows & skeleton keys are no longer hidden.  Useful when starting out or searching for LLD bases.
 
-[v1.0.6](http://pastebin.com/11c7jjve) - Newest
+[v2.0](http://pastebin.com/9pNbvdXe) - Newest
 
-[v1.0.6J] (http://pastebin.com/FXhTRkRM) - Newest
+[v2.0J] (http://pastebin.com/Y64B8DYX) - Newest
 
 ***
+
+[v1.0.6](http://pastebin.com/11c7jjve)
+
+[v1.0.6J] (http://pastebin.com/FXhTRkRM)
 
 [v1.0.5](http://pastebin.com/Hh3YChmU)
 
@@ -124,7 +128,8 @@ Review prior to using.
 
 * Enchant & BO Notification now on by default
 * 15ed Monarchs now appear on map
-* Memory & Leaf bases now appear on map
+* Runewords now appear on the map
+* Eth Skulders added
 * Revised mapped uniques to use OR operators shortening the cfg
 * Gul demoted to red map square
 
