@@ -107,9 +107,9 @@ To prepend "Ninja" to every item name in the game, use this rule:
 
     ItemDisplay[]: Ninja %NAME%
 
-You can append every item's vendor value to its name using the %SELL% action, as shown here:
+You can append every item's vendor value to its name using the %PRICE% action, as shown here:
 
-    ItemDisplay[]: %NAME% ($%SELL%)
+    ItemDisplay[]: %NAME% ($%PRICE%)
 
 To add item level to item names, do this:
 
