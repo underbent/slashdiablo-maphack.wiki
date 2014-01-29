@@ -2,11 +2,15 @@
 
 Version J - _Junk edition_ - Low level whites, blues, bolts, arrows & skeleton keys are no longer hidden.  Useful when starting out or searching for LLD bases.
 
-[v2.0](http://pastebin.com/9pNbvdXe) - Newest
+[v2.1](http://pastebin.com/KWrQi4jQ) - Newest
 
-[v2.0J] (http://pastebin.com/Y64B8DYX) - Newest
+[v2.1J] (http://pastebin.com/RjWwSsAS) - Newest
 
 ***
+
+[v2.0](http://pastebin.com/9pNbvdXe)
+
+[v2.0J] (http://pastebin.com/Y64B8DYX)
 
 [v1.0.6](http://pastebin.com/11c7jjve)
 
@@ -122,6 +126,16 @@ Review prior to using.
 *Will have an orange square appear instead of gold.
 
 **Change list**
+
+2.1
+
+* Memory, Leaf, Faith, Chaos & FOH Bases added to mapped items
+* Plain Diadems added to mapped items
+* Magical UNID Monarchs & Sin Claws added to mapped items
+* Rare Gloves, Boots, Circlets, Rings, Amulets & Jewels appear on the map
+* Rare ETH War Axe/Crystal Sword/Flamberge/GreatSword variants appear on the map
+* Rare Assassin Katars on the map
+* Misc adjustments.
 
 2.0
 
