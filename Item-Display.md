@@ -198,6 +198,7 @@ To display all ethereal paladin shields in purple, use this line:
 - WP11: staves
 - WP12: wands
 - WP13: scepters
+- WEAPON: any weapon
 
 ### Armor Groups
 
@@ -208,6 +209,7 @@ To display all ethereal paladin shields in purple, use this line:
 - EQ5: boots
 - EQ6: belts
 - EQ7: circlets
+- ARMOR: any armor
 
 To display ethereal elite polearms capable of 4+ sockets in purple, use this line in BH.cfg:
 
