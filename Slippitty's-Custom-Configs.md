@@ -14,13 +14,15 @@ Version J - _Junk edition_ - Low level whites, blues, bolts, arrows & skeleton k
 
 The main purpose of this cfg is to display as many valuable or useful items on the map and to remove clutter when farming high density zones like cows.
 
-*Runes*
+### Complete list of items that appear on the map.
+Review prior to using.
+
+### Runes
 
 * Lem-Gul - Red map squares
 * Vex-Zod - Purple map squares
 
-### Complete list of Uniques and Sets that appear on the map.
-Review prior to using.
+### Uniques - Gold map squares
 
 *Helmets*
 
@@ -77,7 +79,6 @@ Review prior to using.
 *Weapons*
 
 * Eth Runemaster
-* Death Cleaver
 * **Eth Death Cleaver***
 * Stormlash
 * Eth Reaper's Toll
@@ -102,8 +103,7 @@ Review prior to using.
 
 **Will have an orange square appear instead of gold.**
 
-
-### Mapped Socketables
+### Mapped Socketables - White map squares
 
 * All Runewords
 * Eth Armors >750 Defense
@@ -118,6 +118,20 @@ Review prior to using.
 * 15ed Great and Blade bow Merc Faith bases
 * 3/3 FoH Conviction sticks
 * Plain Diadems for imbue
+
+### Magic items - Blue map square
+
+* Small & Large charms
+* Jewels
+* Unid Monarchs
+* Unid Greater Talons, Greater Claws, Feral Claws & Runic Talons
+
+### Rare Items - Yellow map square
+
+* Rings, Amulets & Jewels
+* Unid Gloves & Boots
+* Unid Greater Talons, Greater Claws, Feral Claws & Runic Talons
+* Unid ETH Assassin Claws, Beserker Axe, Colossus Sword, Colossus Blade & Crystal Sword Variants
 
 **Change list**
 
