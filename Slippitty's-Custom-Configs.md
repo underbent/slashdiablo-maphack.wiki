@@ -1,47 +1,23 @@
 **Download Here**
 
+Updated Feb 10, 2014
+
+Version 2.2 - [Pastebin](http://pastebin.com/73LduMHp)
+
+Version 2.2J - [Pastebin](http://pastebin.com/XzuVF7cM)
+
 Version J - _Junk edition_ - Low level whites, blues, bolts, arrows & skeleton keys are no longer hidden.  Useful when starting out or searching for LLD bases.
-
-[v2.1](http://pastebin.com/KWrQi4jQ) - Newest
-
-[v2.1J] (http://pastebin.com/RjWwSsAS) - Newest
 
 ***
 
-[v2.0](http://pastebin.com/9pNbvdXe)
-
-[v2.0J] (http://pastebin.com/Y64B8DYX)
-
-[v1.0.6](http://pastebin.com/11c7jjve)
-
-[v1.0.6J] (http://pastebin.com/FXhTRkRM)
-
-[v1.0.5](http://pastebin.com/Hh3YChmU)
-
-[v1.0.5J] (http://pastebin.com/EGAZ7rQn)
-
-[v1.0.4](http://pastebin.com/wUNhd75P)
-
-[v1.0.4J] (http://pastebin.com/igQcawiU)
-
-[v1.0.3](http://pastebin.com/UNMG8Cbr)
-
-[v1.0.2](http://pastebin.com/sY8eURis)
-
-[v1.0.1](http://pastebin.com/LaY8pCy4)
-
-
 *What does this config do?*
 
-Currently it does everything in Fogs Rev 4.0.  The main difference is that Fog's config will display all unique and set items of exceptional/elite quality on the map, while mine should only display uniques/sets worth picking up.
+The main purpose of this cfg is to display as many valuable or useful items on the map and to remove clutter when farming high density zones like cows.
 
-*Changes from Fog's*
+*Runes*
 
-* Lem-Gul are now red on the map.  Previously Lem-Ohm
-* Vex-Zod are now purple on the map.  Previously Lo-Zod
-* Fix - **Magical** Eth Great Poleaxe, Giant Thresher, Thresher, Cryptic Axes wont appear map anymore.
-* Fix - **Magical** Eth Elite armors wont appear on map anymore.
-* Reworked what items will appear on the map.
+* Lem-Gul - Red map squares
+* Vex-Zod - Purple map squares
 
 ### Complete list of Uniques and Sets that appear on the map.
 Review prior to using.
@@ -51,10 +27,11 @@ Review prior to using.
 * Vampire Gaze
 * Shako
 * Nightwings/Veil of Steel
-* Crown of Ages*
-* Andariel's
+* **Crown of Ages***
+* Andariel's Visage
+* **Eth Andariel's Visage***
 * Giant Skull
-* Griffons*
+* **Griffons***
 * Griswolds
 * Mav'inas
 * Jalals
@@ -66,7 +43,7 @@ Review prior to using.
 * Eth Duriel's Shell
 * Ormus Robes
 * Arkaine's Valor
-* Tyraels/Templars*
+* **Tyraels/Templars***
 * IK Armor
 * Tal Rasha Armor
 
@@ -89,29 +66,29 @@ Review prior to using.
 * Gore Riders
 * Marrowwalk
 * Treks
-* Eth Treks*
+* **Eth Treks***
 * Shadow Dancer
 
 *Belts*
 
-* Arachnid*
+* **Arachnid***
 * Verdungo
 
 *Weapons*
 
 * Eth Runemaster
 * Death Cleaver
-* Eth Death Cleaver*
+* **Eth Death Cleaver***
 * Stormlash
 * Eth Reaper's Toll
-* Eth Tomb Reaver*
+* **Eth Tomb Reaver***
 * Windforce
-* Death's Web*
+* **Death's Web***
 * Astreons
 * Bartucs
 * Occy
 * Eshutas
-* Fathom*
+* **Fathom***
 * Titans
 * Thunderstroke
 
@@ -123,9 +100,38 @@ Review prior to using.
 * Torches
 * Annis
 
-*Will have an orange square appear instead of gold.
+**Will have an orange square appear instead of gold.**
+
+
+### Mapped Socketables
+
+* All Runewords
+* Eth Armors >750 Defense
+* 3 BO Hats for Delirium
+* >39@ Elite Pally Spirit Bases
+* >30@ Elite Eth Exile Bases
+* High ED Dusk Shrouds, MagePlates and Archon Plates for Enigma & CoH/Fort
+* 15ed Monarchs
+* Enchant Leaf & Energy Shield Memory bases
+* Hybrid and Ghost Chaos Bases
+* 4os +3 GMB and Matriarchal Faith bases
+* 15ed Great and Blade bow Merc Faith bases
+* 3/3 FoH Conviction sticks
+* Plain Diadems for imbue
 
 **Change list**
+
+2.2
+
+* Now ignores staves that can't roll 4sockets for memory bases.
+* 0socket GMB and Mat bows no longer appear on map.
+* Greater Talon, Greater Claws, Runic Talons & Feral Claws are the only mapped blue assassin claws.
+* Ethereal Assassin Claws added to the Rare ETH weapons list.
+* For better visibility added red 0 indicators to all minimapped socketables.
+* 2500 is now the minimum value for gold to appear on the floor.
+* Removed Leviathan - Unique Kraken Shell from mapped items.
+* Ethereal Andariel's Visage now Orange quality.
+* Improved Hidden Item filter.
 
 2.1
 
@@ -178,3 +184,34 @@ Review prior to using.
 1.0
 
 * Initial Release
+
+***
+
+Older Versions
+
+
+[v2.1](http://pastebin.com/KWrQi4jQ)
+
+[v2.1J] (http://pastebin.com/RjWwSsAS)
+
+[v2.0](http://pastebin.com/9pNbvdXe)
+
+[v2.0J] (http://pastebin.com/Y64B8DYX)
+
+[v1.0.6](http://pastebin.com/11c7jjve)
+
+[v1.0.6J] (http://pastebin.com/FXhTRkRM)
+
+[v1.0.5](http://pastebin.com/Hh3YChmU)
+
+[v1.0.5J] (http://pastebin.com/EGAZ7rQn)
+
+[v1.0.4](http://pastebin.com/wUNhd75P)
+
+[v1.0.4J] (http://pastebin.com/igQcawiU)
+
+[v1.0.3](http://pastebin.com/UNMG8Cbr)
+
+[v1.0.2](http://pastebin.com/sY8eURis)
+
+[v1.0.1](http://pastebin.com/LaY8pCy4)
