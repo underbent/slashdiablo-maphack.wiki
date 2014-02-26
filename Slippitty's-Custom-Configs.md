@@ -1,10 +1,10 @@
 **Download Here**
 
-Updated Feb 10, 2014
+Updated Feb 25, 2014
 
-Version 2.2 - [Pastebin](http://pastebin.com/73LduMHp)
+Version 2.3 - [Pastebin](http://pastebin.com/EuJZj0BG)
 
-Version 2.2J - [Pastebin](http://pastebin.com/XzuVF7cM)
+Version 2.3j - [Pastebin](http://pastebin.com/kM3sW5Lx)
 
 Version J - _Junk edition_ - Low level whites, blues, bolts, arrows & skeleton keys are no longer hidden.  Useful when starting out or searching for LLD bases.
 
@@ -112,16 +112,19 @@ Review prior to using.
 * >30@ Elite Eth Exile Bases
 * High ED Dusk Shrouds, MagePlates and Archon Plates for Enigma & CoH/Fort
 * 15ed Monarchs
+* 10ed Eth Beserker Axe 0/5/6 socket
+* 10ed Eth Colossus Blade 0/6 sockets
+* 10ed Eth Colossus Sword 5 sockets
 * Enchant Leaf & Energy Shield Memory bases
 * Hybrid and Ghost Chaos Bases
 * 4os +3 GMB and Matriarchal Faith bases
 * 15ed Great and Blade bow Merc Faith bases
-* 3/3 FoH Conviction sticks
+* 3/3 FoH & Conviction sticks
 * Plain Diadems for imbue
 
 ### Magic items - Blue map square
 
-* Small & Large charms
+* Small & Grand charms
 * Jewels
 * Unid Monarchs
 * Unid Greater Talons, Greater Claws, Feral Claws & Runic Talons
@@ -134,6 +137,13 @@ Review prior to using.
 * Unid ETH Assassin Claws, Beserker Axe, Colossus Sword, Colossus Blade & Crystal Sword Variants
 
 **Change list**
+
+2.3
+
+* 10%+ ED eBotD and Death Bases Added.
+* 4 Socket Pally shields weren't appearing on the map.
+* Dangerous Monsters appear in purple on map.
+* Fixed imbue diadems not appearing on the map.
 
 2.2
 
@@ -202,6 +212,11 @@ Review prior to using.
 ***
 
 Older Versions
+
+
+Version 2.2 - [Pastebin](http://pastebin.com/73LduMHp)
+
+Version 2.2J - [Pastebin](http://pastebin.com/XzuVF7cM)
 
 
 [v2.1](http://pastebin.com/KWrQi4jQ)
