@@ -282,6 +282,8 @@ Other miscellaneous conditions:
 - RES: matches resist all
 - ID: matches items that have been identified
 - DEF: matches total defense
+- LIFE: matches +HP items (added 2/25/15, only available in builds after this date)
+- IAS: matches increased attack speed (added 2/25/15, only available in builds after this date)
 
 ## Marking Items on the Map
 
