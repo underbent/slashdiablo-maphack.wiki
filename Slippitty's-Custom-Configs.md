@@ -2,11 +2,11 @@
 
 Updated Feb 25, 2014
 
-Version 2.3 - [Pastebin](http://pastebin.com/EuJZj0BG)
+[Version 2.4 - Pastebin](http://pastebin.com/28QkUKYT)
 
-Version 2.3j - [Pastebin](http://pastebin.com/kM3sW5Lx)
+[Version 2.4j - Pastebin](http://pastebin.com/63mVnsGx)
 
-Version J - _Junk edition_ - Low level whites, blues, bolts, arrows & skeleton keys are no longer hidden.  Useful when starting out or searching for LLD bases.
+Version J - _Junk edition_ - Low level whites, blues, bolts, arrows & skeleton keys are no longer hidden.  Useful during reset or searching for LLD bases.
 
 ***
 
@@ -138,6 +138,16 @@ Review prior to using.
 
 **Change list**
 
+2.4
+
+* Added Map Markers for Darkforce, Eth Shaftstop
+* Added Optional Map Marker for Irong Golem bases
+* Added 6 Chant Orb
+* 6 BO hat fix
+* Non-Ebuggable exile bases no longer mapped
+* Presocketed Memory & Leaf Bases only appear on map.
+* Nith Vipers added to Danger Will Robinson list.
+
 2.3
 
 * 10%+ ED eBotD and Death Bases Added.
@@ -214,10 +224,13 @@ Review prior to using.
 Older Versions
 
 
-Version 2.2 - [Pastebin](http://pastebin.com/73LduMHp)
+[v2.3](http://pastebin.com/EuJZj0BG)
 
-Version 2.2J - [Pastebin](http://pastebin.com/XzuVF7cM)
+[v2.3J] (http://pastebin.com/kM3sW5Lx)
 
+[v2.2](http://pastebin.com/73LduMHp)
+
+[v2.2J] (http://pastebin.com/XzuVF7cM)
 
 [v2.1](http://pastebin.com/KWrQi4jQ)
 
