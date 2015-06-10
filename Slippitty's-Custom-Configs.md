@@ -146,7 +146,8 @@ Review prior to using.
 * 6 BO hat fix
 * Non-Ebuggable exile bases no longer mapped
 * Presocketed Memory & Leaf Bases only appear on map.
-* Nith Vipers added to Danger Will Robinson list.
+* Nith Vipers added to Will Robinson list.
+* Uber keys now Gold Square
 
 2.3
 
