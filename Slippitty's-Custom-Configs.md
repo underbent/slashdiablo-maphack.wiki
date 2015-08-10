@@ -2,17 +2,17 @@
 
 Updated June 26, 2015
 
+For BH 0.1.5s
+
+[Version 3.1 - Pastebin](http://pastebin.com/vtWeXSX0)
+
+[Version 3.0j - Pastebin](http://pastebin.com/tsdP4UnN)
+
 For BH 0.1.5
 
 [Version 2.4 - Pastebin](http://pastebin.com/28QkUKYT)
 
 [Version 2.4j - Pastebin](http://pastebin.com/63mVnsGx)
-
-For BH 0.1.5s
-
-[Version 3.0 - Pastebin](http://pastebin.com/xYrrDsHs)
-
-[Version 3.0j - Pastebin](http://pastebin.com/tsdP4UnN)
 
 Version J - _Junk edition_ - Low level whites, blues, bolts, arrows & skeleton keys are no longer hidden.  Useful during reset or searching for LLD bases.
 
@@ -259,6 +259,9 @@ Review prior to using.
 
 Older Versions
 
+[Version 3.0 - Pastebin](http://pastebin.com/xYrrDsHs)
+
+[Version 3.0j - Pastebin](http://pastebin.com/tsdP4UnN)
 
 [v2.3](http://pastebin.com/EuJZj0BG)
 
