@@ -146,6 +146,33 @@ Review prior to using.
 
 **Change list**
 
+3.1
+
+* Fixed improper use of Continue tags
+* No longer have to add exceptions to item filter after when adding items that would potentially be blocked.
+* Added update URL
+* 4k Fort bases will be purple after successful ebug.
+* Removed blade bow from merc faith.
+* Added 10+ ED BA, CS, CB oath bases
+* 3spear AND 3spirit white bases added
+* Energy shield Memory bases moved to optional group.
+* Enchant Leaf bases moved to optional group.
+* Added Energy shield ES to optional group
+* 0/4/5/6 Socket Eth Crystal Swords to optional group.
+* 0/4/5 Socket Eth Flails to optional group.
+* Insight golems to optional group
+* Imbue Diadems moved to optional group
+* 3spear OR 3spirit white base to optional group
+* Added unid magic zon jav's to mapped items
+* Jeweler's armor of stability added
+* Cleaned up Gosu magic section
+* EQ7 for rare circlets instead of individual item codes.
+* Rare druid pelts now mapped.
+
+3.0
+
+* BH 0.1.5s updates
+
 2.4
 
 * Added Map Markers for Darkforce, Eth Shaftstop
