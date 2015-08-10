@@ -1,14 +1,14 @@
-**Download Here**
+###Download Links
 
 Updated June 26, 2015
 
-For BH 0.1.5s
+**For BH 0.1.5s**
 
 [Version 3.1 - Pastebin](http://pastebin.com/vtWeXSX0)
 
 [Version 3.0j - Pastebin](http://pastebin.com/tsdP4UnN)
 
-For BH 0.1.5
+**For BH 0.1.5**
 
 [Version 2.4 - Pastebin](http://pastebin.com/28QkUKYT)
 
@@ -18,7 +18,7 @@ Version J - _Junk edition_ - No item filter.
 
 ***
 
-*What does this config do?*
+###What does this config do?
 
 The main purpose of this cfg is to display as many valuable or useful items on the map and to remove clutter when farming high density zones like cows.
 
@@ -37,11 +37,11 @@ Review prior to using.
 * Vampire Gaze
 * Shako
 * Nightwings/Veil of Steel
-* **Crown of Ages***
+* **Crown of Ages**
 * Andariel's Visage
-* **Eth Andariel's Visage***
+* **Eth Andariel's Visage**
 * Giant Skull
-* **Griffons***
+* **Griffons**
 * Griswolds
 * Mav'inas
 * Jalals
@@ -51,9 +51,11 @@ Review prior to using.
 
 * Viper Magi
 * Eth Duriel's Shell
+* Eth Shaftstop
+* Eth Skulders
 * Ormus Robes
 * Arkaine's Valor
-* **Tyraels/Templars***
+* **Tyraels/Templars**
 * IK Armor
 * Tal Rasha Armor
 
@@ -63,6 +65,7 @@ Review prior to using.
 * Herald of Zakarum
 * Griswold
 * Homunculous
+* Darkforce
 
 *Gloves*
 
@@ -76,28 +79,28 @@ Review prior to using.
 * Gore Riders
 * Marrowwalk
 * Treks
-* **Eth Treks***
+* **Eth Treks**
 * Shadow Dancer
 
 *Belts*
 
-* **Arachnid***
+* **Arachnid**
 * Verdungo
 
 *Weapons*
 
 * Eth Runemaster
-* **Eth Death Cleaver***
+* **Eth Death Cleaver**
 * Stormlash
 * Eth Reaper's Toll
-* **Eth Tomb Reaver***
+* **Eth Tomb Reaver**
 * Windforce
-* **Death's Web***
+* **Death's Web**
 * Astreons
 * Bartucs
 * Occy
 * Eshutas
-* **Fathom***
+* **Fathom**
 * Titans
 * Thunderstroke
 
@@ -120,15 +123,22 @@ Review prior to using.
 * >30@ Elite Eth Exile Bases
 * High ED Dusk Shrouds, MagePlates and Archon Plates for Enigma & CoH/Fort
 * 15ed Monarchs
-* 10ed Eth Beserker Axe 0/5/6 socket
-* 10ed Eth Colossus Blade 0/6 sockets
-* 10ed Eth Colossus Sword 5 sockets
-* Enchant Leaf & Energy Shield Memory bases
+* 10ed Eth Beserker Axe 0/4/5/6 socket
+* 10ed Eth Colossus Blade 0/4/6 sockets
+* 10ed Eth Colossus Sword 4/5 sockets
 * Hybrid and Ghost Chaos Bases
 * 4os +3 GMB and Matriarchal Faith bases
-* 15ed Great and Blade bow Merc Faith bases
+* 15ed Great Merc Faith
 * 3/3 FoH & Conviction sticks
+* 3 Bone Spear and 3 Bone Spirit white bases
+
+Optinal White Items
 * Plain Diadems for imbue
+* Enchant Leaf & Energy Shield Memory bases
+* 0/4/5/6 Socket Eth Crystal Swords
+* 0/4/5 Socket Eth Flails
+* Insight Golem Bases
+* Staff CTA Base - Energy Shield
 
 ### Magic items - Blue map square
 
@@ -136,15 +146,19 @@ Review prior to using.
 * Jewels
 * Unid Monarchs
 * Unid Greater Talons, Greater Claws, Feral Claws & Runic Talons
+* Unid Sorc orbs
+* Unid Barbarian Hats
+* Unid Zon Javelins
 
 ### Rare Items - Yellow map square
 
 * Rings, Amulets & Jewels
 * Unid Gloves & Boots
 * Unid Greater Talons, Greater Claws, Feral Claws & Runic Talons
+* Unid Druid Pelts
 * Unid ETH Assassin Claws, Beserker Axe, Colossus Sword, Colossus Blade & Crystal Sword Variants
 
-**Change list**
+###Change list
 
 3.1
 
