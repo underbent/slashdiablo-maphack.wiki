@@ -14,7 +14,7 @@ For BH 0.1.5
 
 [Version 2.4j - Pastebin](http://pastebin.com/63mVnsGx)
 
-Version J - _Junk edition_ - Low level whites, blues, bolts, arrows & skeleton keys are no longer hidden.  Useful during reset or searching for LLD bases.
+Version J - _Junk edition_ - No item filter.
 
 ***
 
