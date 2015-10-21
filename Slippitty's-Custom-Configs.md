@@ -4,9 +4,9 @@ Updated June 26, 2015
 
 **For BH 0.1.5s**
 
-[Version 3.1 - Pastebin](http://pastebin.com/vtWeXSX0)
+[Version 3.2 - Pastebin](http://pastebin.com/vtWeXSX0)
 
-[Version 3.0j - Pastebin](http://pastebin.com/tsdP4UnN)
+[Version 3.2j - Pastebin](http://pastebin.com/HDk18A0N)
 
 **For BH 0.1.5**
 
@@ -160,6 +160,13 @@ Optinal White Items
 
 ###Change list
 
+3.2
+
+* Fixed +5/6 Zon Javas
+* 40@ Elite Shields mapped, non elite aren't mapped but aren't filtered
+* Gold pile bumped to 5k
+* Rare zon javas
+
 3.1
 
 * Fixed improper use of Continue tags
@@ -272,6 +279,8 @@ Optinal White Items
 ***
 
 Older Versions
+
+[Version 3.1 - Pastebin](http://pastebin.com/RhKGnAee)
 
 [Version 3.0 - Pastebin](http://pastebin.com/xYrrDsHs)
 
