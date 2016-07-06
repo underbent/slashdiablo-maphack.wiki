@@ -20,5 +20,5 @@ The full list of items and changes can be found here: https://github.com/slippit
 
 * [No Filter](http://i.imgur.com/3Qvh81E.jpg)
 * [Filter](http://i.imgur.com/RrHXpfX.jpg)
-* [Colored boxes for items](https://i.imgur.com/emAsPoC.jpg)
+* [Colored boxes for items](http://i.imgur.com/emAsPoC.jpg)
 * [Dangerous Monsters are purple](http://i.imgur.com/s3vLGdD.jpg)
