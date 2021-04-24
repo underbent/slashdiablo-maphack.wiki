@@ -1,5 +1,3 @@
-See the [Advanced Item Display](https://github.com/planqi/slashdiablo-maphack/wiki/Advanced-Item-Display#runes-gems-and-gold) section on Runes, Gems and Gold for use
-
 <table>
 <tr><th>Gem Number</th><th>Gem Type</th></tr>
 <tr><td>1</td><td>Amethyst</td></tr>
